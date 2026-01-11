@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>حاسبة خلط الجبس الفرنسي</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <header class="header">
+      <img class="logo" src="mr-resin-logo.jpg" alt="Mr Resin" />
+      <div>
+        <h1>حاسبة خلط الجبس الفرنسي</h1>
+        <p class="subtitle">
+          في Mr Resin نحرص على تقديم أفضل منتجات الجبس الفرنسي من حيث الجودة،
+          النعومة، والنتائج الاحترافية.
+        </p>
+      </div>
+    </header>
+
+    <section class="info">
+      <p>
+        🔹 <strong>نسبة الخلط الصحيحة:</strong>  
+        4 جبس : 1 ماء  
+      </p>
+      <p>
+        مثال:  
+        100 جرام جبس ⟶ 25 جرام ماء  
+        <br />
+        200 جرام جبس ⟶ 50 جرام ماء  
+      </p>
+    </section>
+
+    <section class="grid">
+      <label class="field">
+        <span>كمية الجبس (بالجرام)</span>
+        <input id="gypsumInput" type="number" min="1" step="1" value="100" />
+      </label>
+    </section>
+
+    <section class="results">
+      <div class="row">
+        <span>كمية الماء المطلوبة</span>
+        <strong id="waterResult">25</strong> جرام
+      </div>
+    </section>
+
+    <p class="note">
+      هذه النسبة تعطي قوامًا مثاليًا يشبه الزبادي الرائب ونتيجة نهائية ناعمة وخالية من الفقاعات.
+    </p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
